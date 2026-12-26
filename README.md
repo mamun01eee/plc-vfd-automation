@@ -10,7 +10,7 @@ By [Abdullah Al Mamun](https://github.com/mamun01eee), Meherpur, Bangladesh. Liv
 
 Industrial automation as a supporting skill alongside power sector and industrial electrical work: VFD motor speed control and PLC based conveyor control, from industrial automation training at BM Engineering Firm, Rajshahi.
 
-## FIG. 16: VFD Motor Speed Control
+## VFD Motor Speed Control
 
 ![VFD Motor Speed Control diagram](diagrams/fig-16-vfd-motor-speed-control.svg)
 
@@ -19,7 +19,7 @@ Variable speed without wasting energy: MCCB and line choke feed the drive, the V
 ### Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | MCCB | INCOMER | MCCB sized to drive input current protects the feeder cable. |
 | Line Choke | INPUT FILTER | Input choke reduces harmonics and protects the drive rectifier from supply transients. |
 | VFD Drive | SPEED CONTROL | The drive rectifies AC to DC, then inverts it back at variable frequency: motor speed follows frequency. |
@@ -34,7 +34,7 @@ Variable speed without wasting energy: MCCB and line choke feed the drive, the V
 
 **Tags:** VFD, Motor control, Energy saving
 
-## FIG. 30: PLC-Based Conveyor Control
+## PLC-Based Conveyor Control
 
 ![PLC-Based Conveyor Control diagram](diagrams/fig-30-plc-based-conveyor-control.svg)
 
@@ -43,7 +43,7 @@ Industrial automation in one line: sensors and push buttons into the PLC, logic 
 ### Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Sensors | INPUTS | Photo-eye detects product, limit switches confirm position; inputs wired to PLC terminals. |
 | Push Buttons | OPERATOR INPUTS | Start/stop are PLC inputs; emergency stop is hardwired in the contactor circuit as well. |
 | PLC Controller | CONTROL LOGIC | Ladder logic sequences the conveyor, counts product and raises jam alarms after a timer. |
